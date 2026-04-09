@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#001F80"
+    tools:context=".SplashActivity">
+
+    <!-- Subtle radial glow behind logo (decorative circle) -->
+    <View
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/splash_glow_circle"/>
+
+    <!-- Main content column -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp">
+
+        <!-- App icon / heartbeat emoji badge -->
+        <TextView
+            android:id="@+id/splash_icon"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:text="🌿"
+            android:textSize="52sp"
+            android:background="@drawable/splash_icon_bg"
+            android:elevation="6dp"/>
+
+        <!-- App name -->
+        <TextView
+            android:id="@+id/splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Health &amp; Wellness"
+            android:textSize="34sp"
+            android:textStyle="bold|italic"
+            android:textColor="#D9EAFF"
+            android:letterSpacing="0.02"
+            android:textAlignment="center"/>
+
+        <!-- Tagline -->
+        <TextView
+            android:id="@+id/splash_tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Small steps. Big changes."
+            android:textSize="15sp"
+            android:textColor="#AFCBFF"
+            android:textAlignment="center"
+            android:letterSpacing="0.05"/>
+
+        <!-- Animated wellness tip pills -->
+        <LinearLayout
+            android:id="@+id/splash_pills"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💧 Hydrate"
+                android:textSize="12sp"
+                android:textColor="#D9EAFF"
+                android:background="@drawable/splash_pill_bg"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🧘 Meditate"
+                android:textSize="12sp"
+                android:textColor="#D9EAFF"
+                android:background="@drawable/splash_pill_bg"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏃 Move"
+                android:textSize="12sp"
+                android:textColor="#D9EAFF"
+                android:background="@drawable/splash_pill_bg"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="7dp"
+                android:paddingBottom="7dp"/>
+        </LinearLayout>
+
+        <!-- Loading progress bar -->
+        <ProgressBar
+            android:id="@+id/splash_progress"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:layout_width="200dp"
+            android:layout_height="6dp"
+            android:layout_marginTop="52dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#9BBFFF"
+            android:progressBackgroundTint="#47699D"
+            android:indeterminate="false"/>
+
+        <!-- Loading label -->
+        <TextView
+            android:id="@+id/splash_loading_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Loading your wellness journey…"
+            android:textSize="12sp"
+            android:textColor="#AFCBFF"
+            android:textAlignment="center"/>
+
+    </LinearLayout>
+
+    <!-- Bottom quote -->
+    <TextView
+        android:id="@+id/splash_quote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="36dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:text="&quot;A healthy life is a happy life. 🌿&quot;"
+        android:textSize="13sp"
+        android:textColor="#47699D"
+        android:textAlignment="center"
+        android:textStyle="italic"/>
+
+</FrameLayout>
